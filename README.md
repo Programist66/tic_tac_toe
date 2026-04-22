@@ -25,7 +25,7 @@
 ### 2. Загрузка проекта
 
 ```bash
-git clone [https://github.com/Programist66/tic_tac_toe.git](https://github.com/Programist66/tic_tac_toe.git)
+git clone https://github.com/Programist66/tic_tac_toe.git
 cd tic_tac_toe
 ```
 
