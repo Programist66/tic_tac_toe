@@ -20,29 +20,33 @@
 
 - **Flutter SDK:** `>=3.0.0`
 - **Visual Studio 2022:** (с установленной рабочей нагрузкой "Desktop development with C++")
-- **Сервер:** Запущенный [C# Server проекта](ссылка_на_ваш_репозиторий_сервера).
+- **Сервер:** Запущенный [C# Server проекта](https://github.com/Programist66/Game.Server).
 
 ### 2. Загрузка проекта
 
-````bash
+```bash
 git clone [https://github.com/Programist66/tic_tac_toe.git](https://github.com/Programist66/tic_tac_toe.git)
-cd tic_tac_toe```
+cd tic_tac_toe
+```
 
 ### 3. Очистка и установка зависимостей
 Крайне важно выполнить очистку, если проект перемещался между папками (особенно если в путях была кириллица):
 
 ```bash
 flutter clean
-flutter pub get```
+flutter pub get
+```
 
 ### 4. Запуск приложения
 * **Вариант А: Windows (Рекомендуется)**
     Поскольку проект использует сырые TCP-сокеты (dart:io), Windows-версия является наиболее стабильной для тестирования.
     ```bash
-    flutter run -d windows```
+    flutter run -d windows
+    ```
 
 * **Вариант Б: Android**
     Убедитесь, что сервер и устройство находятся в одной локальной сети
     ```bash
-    flutter run -d android```
+    flutter run -d android
+    ```
 
